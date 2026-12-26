@@ -1,0 +1,12 @@
+{
+  "name": "skills-market",
+  "description": "Skills and reviewers for Claude, made for people who do not have to be engineers.",
+  "owner": { "name": "iudofia2026" },
+  "plugins": [
+    {
+      "name": "starter",
+      "source": "./",
+      "description": "Seven skills and four reviewers: grill an idea, save anything, wrap up your day, plan and prove, explain simply, get a council, clean before you share."
+    }
+  ]
+}
